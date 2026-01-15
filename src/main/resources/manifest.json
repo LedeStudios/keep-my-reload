@@ -1,0 +1,20 @@
+{
+  "Group": "Lede",
+  "Name": "KeepMyReload",
+  "Version": "0.1.0",
+  "Description": "Preserves the crossbow's loaded state so you don’t have to reload every time you switch items.",
+  "Authors": [
+    {
+      "Name": "Lede",
+      "Email": "ledestudios@ledestudios.net",
+      "Url": "https://ledestudios.net"
+    }
+  ],
+  "Website": "https://ledestudios.net",
+  "ServerVersion": "*",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": false,
+  "Main": "net.ledestudios.keepmyreload.KeepMyReloadPlugin"
+}
